@@ -1,0 +1,78 @@
+{
+  "label": "second_universe_C",
+  "test_start": "2018-01-01",
+  "test_end": "2026-12-30",
+  "n_intervals": 21,
+  "results": {
+    "momentum": {
+      "params": {
+        "lookback": 126
+      },
+      "train_sharpe": -0.396760998269393,
+      "ann_return": -0.03112639976327064,
+      "ann_vol": 0.10024489857176119,
+      "sharpe": -0.31050357880295065,
+      "max_drawdown": -0.36340646938930676,
+      "days": 2261,
+      "sharpe_ci_bonferroni": [
+        -0.9706572627483064,
+        0.39251850388333176
+      ],
+      "sharpe_ci_all_looks": [
+        -1.1931308681028785,
+        0.5532447153047721
+      ],
+      "p_vs_equal_weight": 0.008,
+      "passes": false
+    },
+    "reversal": {
+      "params": {
+        "lookback": 10
+      },
+      "train_sharpe": -0.3354972215937939,
+      "ann_return": -0.031759021860956624,
+      "ann_vol": 0.10598239762322913,
+      "sharpe": -0.2996631758970106,
+      "max_drawdown": -0.36527362306482825,
+      "days": 2261,
+      "sharpe_ci_bonferroni": [
+        -0.9354211289418709,
+        0.38233042468534023
+      ],
+      "sharpe_ci_all_looks": [
+        -1.145633092213057,
+        0.6167507939753
+      ],
+      "p_vs_equal_weight": 0.0065,
+      "passes": false
+    },
+    "trend": {
+      "params": {
+        "window": 100
+      },
+      "train_sharpe": -0.2205739608973222,
+      "ann_return": 0.006223970799028999,
+      "ann_vol": 0.10349005694105462,
+      "sharpe": 0.06014076118031338,
+      "max_drawdown": -0.23952181659067096,
+      "days": 2261,
+      "sharpe_ci_bonferroni": [
+        -0.6774339676983545,
+        0.8093432968166578
+      ],
+      "sharpe_ci_all_looks": [
+        -0.8708650901737812,
+        0.9857695841723775
+      ],
+      "p_vs_equal_weight": 0.101,
+      "passes": false
+    },
+    "equal_weight_stocks": {
+      "ann_return": 0.14924768184677567,
+      "ann_vol": 0.1751623344355273,
+      "sharpe": 0.8520535098355285,
+      "max_drawdown": -0.3466265303441033,
+      "days": 2261
+    }
+  }
+}

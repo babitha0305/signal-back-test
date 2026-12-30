@@ -1,0 +1,48 @@
+{
+  "label": "beta_hedged_benchmark",
+  "test_start": "2018-01-01",
+  "test_end": "2026-12-30",
+  "n_intervals": 21,
+  "results": {
+    "beta_hedged_equal_weight": {
+      "train_beta": 0.6406758569840819,
+      "ann_return": -0.010441766730297595,
+      "ann_vol": 0.05541488165251075,
+      "sharpe": -0.18842892773415312,
+      "max_drawdown": -0.17671551993250334,
+      "days": 2261,
+      "sharpe_ci_bonferroni": [
+        -0.8194523008270715,
+        0.547836351790573
+      ],
+      "leftover_test_beta": -0.08014210518413428
+    },
+    "signals_vs_zero": {
+      "momentum": {
+        "sharpe": 0.11499574484388148,
+        "sharpe_ci_bonferroni": [
+          -0.5840932655721951,
+          0.7883779794928888
+        ],
+        "interval_excludes_zero": false
+      },
+      "reversal": {
+        "sharpe": -0.16724217364501856,
+        "sharpe_ci_bonferroni": [
+          -0.6910161408153764,
+          0.45570075872386395
+        ],
+        "interval_excludes_zero": false
+      },
+      "trend": {
+        "sharpe": -0.04056103310648145,
+        "sharpe_ci_bonferroni": [
+          -0.718886668573043,
+          0.530471493593356
+        ],
+        "interval_excludes_zero": false
+      }
+    },
+    "alpha_bonferroni": 0.016666666666666666
+  }
+}

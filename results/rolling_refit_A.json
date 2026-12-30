@@ -1,0 +1,146 @@
+{
+  "label": "rolling_refit_A",
+  "test_start": "2018-01-01",
+  "test_end": "2026-12-30",
+  "n_intervals": 21,
+  "results": {
+    "momentum": {
+      "params_by_year": {
+        "2018": {
+          "lookback": 126
+        },
+        "2019": {
+          "lookback": 126
+        },
+        "2020": {
+          "lookback": 126
+        },
+        "2021": {
+          "lookback": 126
+        },
+        "2022": {
+          "lookback": 126
+        },
+        "2023": {
+          "lookback": 126
+        },
+        "2024": {
+          "lookback": 126
+        },
+        "2025": {
+          "lookback": 126
+        },
+        "2026": {
+          "lookback": 252
+        }
+      },
+      "ann_return": 0.006751587901961006,
+      "ann_vol": 0.08519630638510904,
+      "sharpe": 0.07924742501678543,
+      "max_drawdown": -0.17214473399849362,
+      "days": 2261,
+      "sharpe_ci_bonferroni": [
+        -0.6107583958864943,
+        0.7684336009237824
+      ],
+      "sharpe_ci_all_looks": [
+        -0.7951725279835807,
+        1.0073018145342036
+      ],
+      "p_vs_equal_weight": 0.0985,
+      "passes": false
+    },
+    "reversal": {
+      "params_by_year": {
+        "2018": {
+          "lookback": 10
+        },
+        "2019": {
+          "lookback": 10
+        },
+        "2020": {
+          "lookback": 10
+        },
+        "2021": {
+          "lookback": 10
+        },
+        "2022": {
+          "lookback": 10
+        },
+        "2023": {
+          "lookback": 10
+        },
+        "2024": {
+          "lookback": 10
+        },
+        "2025": {
+          "lookback": 10
+        },
+        "2026": {
+          "lookback": 10
+        }
+      },
+      "ann_return": -0.015197705054994895,
+      "ann_vol": 0.09087244397608062,
+      "sharpe": -0.16724217364501856,
+      "max_drawdown": -0.24912440646473522,
+      "days": 2261,
+      "sharpe_ci_bonferroni": [
+        -0.6910161408153764,
+        0.45570075872386395
+      ],
+      "sharpe_ci_all_looks": [
+        -0.8508369832223938,
+        0.6591680770059699
+      ],
+      "p_vs_equal_weight": 0.032,
+      "passes": false
+    },
+    "trend": {
+      "params_by_year": {
+        "2018": {
+          "window": 100
+        },
+        "2019": {
+          "window": 100
+        },
+        "2020": {
+          "window": 100
+        },
+        "2021": {
+          "window": 100
+        },
+        "2022": {
+          "window": 100
+        },
+        "2023": {
+          "window": 200
+        },
+        "2024": {
+          "window": 200
+        },
+        "2025": {
+          "window": 200
+        },
+        "2026": {
+          "window": 200
+        }
+      },
+      "ann_return": 0.0026621649469763787,
+      "ann_vol": 0.08145246043486844,
+      "sharpe": 0.03268366520499546,
+      "max_drawdown": -0.21434887157833638,
+      "days": 2261,
+      "sharpe_ci_bonferroni": [
+        -0.6340355913172745,
+        0.6310439543611635
+      ],
+      "sharpe_ci_all_looks": [
+        -0.8315884196933369,
+        0.8094249370357052
+      ],
+      "p_vs_equal_weight": 0.1355,
+      "passes": false
+    }
+  }
+}

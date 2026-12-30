@@ -1,0 +1,57 @@
+{
+  "momentum": {
+    "params": {
+      "lookback": 126
+    },
+    "train_sharpe": 0.2391140358800137,
+    "ann_return": 0.009635315170726005,
+    "ann_vol": 0.08378844959704321,
+    "sharpe": 0.11499574484388148,
+    "max_drawdown": -0.17214473399849362,
+    "days": 2261,
+    "sharpe_ci_bonferroni": [
+      -0.5840932655721951,
+      0.7883779794928888
+    ],
+    "p_vs_equal_weight": 0.125
+  },
+  "reversal": {
+    "params": {
+      "lookback": 10
+    },
+    "train_sharpe": 0.20081948827326904,
+    "ann_return": -0.015197705054994895,
+    "ann_vol": 0.09087244397608062,
+    "sharpe": -0.16724217364501856,
+    "max_drawdown": -0.24912440646473522,
+    "days": 2261,
+    "sharpe_ci_bonferroni": [
+      -0.6910161408153764,
+      0.45570075872386395
+    ],
+    "p_vs_equal_weight": 0.032
+  },
+  "trend": {
+    "params": {
+      "window": 100
+    },
+    "train_sharpe": 0.06294293685155487,
+    "ann_return": -0.003399634290652703,
+    "ann_vol": 0.08381527861304545,
+    "sharpe": -0.04056103310648145,
+    "max_drawdown": -0.2410498893719345,
+    "days": 2261,
+    "sharpe_ci_bonferroni": [
+      -0.718886668573043,
+      0.530471493593356
+    ],
+    "p_vs_equal_weight": 0.1035
+  },
+  "equal_weight_benchmark": {
+    "ann_return": 0.08280292800281261,
+    "ann_vol": 0.11953949823864304,
+    "sharpe": 0.6926825795897917,
+    "max_drawdown": -0.22372798922421078,
+    "days": 2261
+  }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "when": "2026-12-30T20:36:41.268592+00:00",
+    "split": "2018-01-01",
+    "cost_bps": 5.0
+  },
+  {
+    "when": "2026-12-30T20:54:52.235534+00:00",
+    "label": "beta_hedged_benchmark",
+    "split": "2018-01-01",
+    "cost_bps": 5.0,
+    "declaration_sha256": "e90b1fa1f658af8a594622dbd5ff7e1909a755837d8c60c5f49e7d6e18e47ae7"
+  },
+  {
+    "when": "2026-12-30T20:54:56.059730+00:00",
+    "label": "rolling_refit_A",
+    "split": "2018-01-01",
+    "cost_bps": 5.0,
+    "declaration_sha256": "e90b1fa1f658af8a594622dbd5ff7e1909a755837d8c60c5f49e7d6e18e47ae7"
+  },
+  {
+    "when": "2026-12-30T20:55:09.870328+00:00",
+    "label": "cost_sensitivity_B",
+    "split": "2018-01-01",
+    "cost_bps": [
+      0,
+      5,
+      10,
+      20
+    ],
+    "declaration_sha256": "e90b1fa1f658af8a594622dbd5ff7e1909a755837d8c60c5f49e7d6e18e47ae7"
+  },
+  {
+    "when": "2026-12-30T20:56:14.217730+00:00",
+    "label": "second_universe_C",
+    "split": "2018-01-01",
+    "cost_bps": 5.0,
+    "declaration_sha256": "e90b1fa1f658af8a594622dbd5ff7e1909a755837d8c60c5f49e7d6e18e47ae7"
+  }
+]
